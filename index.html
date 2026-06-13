@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background">
+    <span class="shape shape-1"></span>
+    <span class="shape shape-2"></span>
+    <span class="shape shape-3"></span>
+  </div>
+
+  <main class="page">
+    <section class="login-card" aria-labelledby="login-title">
+      <h1 id="login-title" class="login-card__title">Login</h1>
+
+      <form class="login-form" action="#" method="post">
+        <div class="field">
+          <label class="field__label" for="email">Email</label>
+          <div class="field__control">
+            <svg class="field__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm0 2v.01L12 13l8-4.99V8H4zm0 8h16v-1.01L12 15l-8 3.99V16z"/>
+            </svg>
+            <input
+              class="field__input"
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              autocomplete="email"
+              required
+            >
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="password">Password</label>
+          <div class="field__control">
+            <svg class="field__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M17 9V7a5 5 0 0 0-10 0v2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-2zm-8-2a3 3 0 0 1 6 0v2H9V7zm10 11H5v-6h14v6z"/>
+            </svg>
+            <input
+              class="field__input"
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+              required
+            >
+          </div>
+        </div>
+
+        <button class="login-button" type="submit">Login</button>
+
+        <a class="forgot-link" href="#">Forgot password?</a>
+      </form>
+
+      <p class="signup-text">
+        Don't have an account?
+        <a class="signup-link" href="#">Sign up</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
